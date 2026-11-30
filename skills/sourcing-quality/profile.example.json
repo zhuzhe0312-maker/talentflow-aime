@@ -1,0 +1,63 @@
+{
+  "profile_version": "0.1-draft",
+  "role": "AI product intern (synthetic)",
+  "approval": {
+    "status": "pending",
+    "owner": null
+  },
+  "mode": "plan",
+  "criteria": [
+    {
+      "id": "M1",
+      "tier": "must-have",
+      "requirement": "Demonstrated product requirements analysis",
+      "rationale": "Role needs requirements analysis",
+      "evidence": [
+        "Project describing user needs and requirements"
+      ],
+      "equivalents": [
+        "Course or independent project"
+      ],
+      "source": "synthetic JD"
+    },
+    {
+      "id": "P1",
+      "tier": "preferred",
+      "requirement": "Designed an AI evaluation",
+      "weight": 2,
+      "evidence": [
+        "Evaluation rubric or test cases"
+      ]
+    },
+    {
+      "id": "P2",
+      "tier": "preferred",
+      "requirement": "Analyzed product metrics",
+      "weight": 1,
+      "evidence": [
+        "Metric definition and analysis example"
+      ]
+    },
+    {
+      "id": "Q1",
+      "tier": "potential",
+      "requirement": "Learning approach",
+      "interview_question": "Describe how you learned a new tool and verified the outcome."
+    }
+  ],
+  "limits": {
+    "max_queries": 8,
+    "max_pages": 3,
+    "max_review": 100
+  },
+  "tools": {
+    "search": null,
+    "detail": null,
+    "lookup": null,
+    "write": null
+  },
+  "delivery": {
+    "destination": null,
+    "approved": false
+  }
+}
