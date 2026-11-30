@@ -1,0 +1,32 @@
+[
+  {
+    "id": "S1",
+    "label": true,
+    "retrieved": true,
+    "recommended": true
+  },
+  {
+    "id": "S2",
+    "label": true,
+    "retrieved": false,
+    "recommended": false
+  },
+  {
+    "id": "S3",
+    "label": false,
+    "retrieved": true,
+    "recommended": true
+  },
+  {
+    "id": "S4",
+    "label": false,
+    "retrieved": true,
+    "recommended": false
+  },
+  {
+    "id": "S5",
+    "label": null,
+    "retrieved": true,
+    "recommended": false
+  }
+]
