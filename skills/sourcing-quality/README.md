@@ -1,0 +1,2 @@
+# TalentFlow V2 — Sourcing Quality
+Independent, portable Skill; original TalentFlow remains unchanged. Import SKILL.md and companion files into an agent that supports instruction skills, or provide them in an authorized session. Configure the profile and actual tools, run plan, get profile approval, then test search and review. Deliver only approved rows. No internal Aime API is assumed. Use the synthetic fixture and evaluate.py to demonstrate metrics. No production performance is claimed. See EVALUATION.md for human labeling and iteration.
